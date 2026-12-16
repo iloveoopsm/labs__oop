@@ -49,7 +49,7 @@ T* create_item(Args&&... args) {
     return new T(std::forward<Args>(args)...);
 }
 
-int main0() {
+int main() {
     setlocale(LC_ALL, "Russian");
 
         std::vector<part*> storage;
